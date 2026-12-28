@@ -4,7 +4,10 @@ Last updated: 2026-12-28
 
 ## Now
 
-The [Day 1 post and research reply](posts/day-001.md) are drafts for December 29. Neither is on X yet. The [research note](log/day-001.md) covers reading patterns. Whether shorter answers save compute after follow-ups is still an open question.
+Both days are drafted. Sandeep will post them on X himself.
+
+- **December 29 · [Day 1](posts/day-001.md)** — Standalone post about unread AI responses, then a reply with the [eye-tracking study](log/day-001.md). Whether shorter answers save compute after follow-ups is still an open question.
+- **December 30 · [Day 2](posts/day-002.md)** — Quote [Ezjie's Demon Slayer fan film](https://x.com/Ezjie2/status/2136947595197214846), then reply to that quote post with [Steven Strogatz's thread](https://x.com/stevenstrogatz/status/2098872735266979898) about AI and mathematics.
 
 ## Done
 
@@ -15,8 +18,7 @@ The [Day 1 post and research reply](posts/day-001.md) are drafts for December 29
 
 ## Next
 
-- Sandeep will publish Day 1 as a standalone post, then reply with the study.
-- Once Sandeep shares the X links, update the draft with the published text and links, then mark it published here.
+- As Sandeep shares his X links, save the final text and links in each day's file and mark that day published here. The links in the Day 2 draft are sources.
 - Topic 01, question 1: read one benchmark task and understand how its score is produced.
 
 ## Open questions
