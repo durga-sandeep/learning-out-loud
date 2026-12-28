@@ -24,6 +24,7 @@ The commitment is to share something every day. An experiment moves at the pace 
 4. **Mistakes stay in.** Correct them in a later note; do not rewrite history.
 5. **Small commits.** One idea each, with a message that says why.
 6. **Pull first, push last.** Never end a session with unpushed work.
+7. **Commit with the no-reply email.** Set `git config user.email "214516820+durga-sandeep@users.noreply.github.com"` before the first commit. Never commit with a work or personal address.
 
 ## Who does what
 
