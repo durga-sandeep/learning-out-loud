@@ -1,3 +1,3 @@
-# Daily log
+# Log
 
-One file per day, named `day-001.md`, `day-002.md`, and so on. Each note is short: what I did, what I learned, what I still don't understand.
+`day-NNN.md` holds the facts behind that day's post: what was done, what was found, and the commands that produced any numbers. A day has a log entry only when its post relies on technical work or data.

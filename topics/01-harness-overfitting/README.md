@@ -1,31 +1,36 @@
-# 01: Do self-improving agent harnesses really improve, or overfit the benchmark?
+# 01: How do agent harnesses and their benchmarks work?
 
-## The question
+A harness is the code around a model that turns it into an agent: the loop, the tools, the prompts and the context handling. A benchmark scores how well an agent does a set of tasks.
 
-A harness is the code around a model that turns it into an agent: the loop, the tools, the prompts, the context handling. Several 2026 papers let an agent rewrite its own harness and report higher benchmark scores afterwards. Other papers find that the gains shrink or vanish on tasks the optimiser never saw.
+Several 2026 papers let an agent rewrite its own harness and report higher scores. Others report that the gains shrink on tasks the optimiser never saw. I want to understand enough to judge those claims for myself.
 
-I want to see for myself which is true, and why the papers disagree.
+## Questions, in order
 
-## Plan
+Each one is finished when I can explain the answer, not when a run completes.
 
-1. **Reproduce.** Run Terminal-Bench 2 with one open harness and match a published score.
-2. **Audit.** Read 30 to 50 failed tasks by hand. Sort them into real failures, broken tasks and infrastructure noise. Report scores with error bars.
-3. **Optimise.** Write a simple harness optimiser and run it on half the tasks.
-4. **Test.** Score the optimised harness on the other half and on a second benchmark.
-5. **Write up.** Share the numbers, including what failed.
+1. What is a benchmark task, and how is its score produced?
+2. What does a harness do, step by step?
+3. How much does a score move by chance between identical runs?
+4. Why do tasks fail?
+5. What does one hand-made change to a harness do to the score?
+6. Can that change be automated, and what happens on tasks the optimiser did not see?
 
-## Prior work to read
+## Setup
 
-These already study the question. I have not read them in full yet.
+Terminal-Bench 2, run with Harbor.
 
-- [Meta-Harness: End-to-End Optimization of Model Harnesses](https://arxiv.org/pdf/2603.28052)
+## Findings
+
+None yet.
+
+## Papers to read
+
+Not read in full yet.
+
+- [Meta-Harness](https://arxiv.org/pdf/2603.28052)
 - [Self-Harness](https://arxiv.org/html/2606.09498v1)
 - [AHE](https://arxiv.org/html/2604.25850v2)
 - [Automatic harness evolution on Terminal-Bench 2.1](https://huggingface.co/papers/2607.12227)
-- [Do Agent Optimizers Compound? A Continual-Learning Evaluation on Terminal-Bench 2.0](https://arxiv.org/pdf/2607.14004)
+- [Do Agent Optimizers Compound?](https://arxiv.org/pdf/2607.14004)
 - [StarHarness](https://huggingface.co/papers/2608.24804.md)
-- [TransHarness: From Benchmark Overfitting to Transferable Harness Evolution](https://arxiv.org/pdf/2611.33757)
-
-## Results
-
-Nothing yet.
+- [TransHarness](https://arxiv.org/pdf/2611.33757)
