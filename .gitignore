@@ -1,0 +1,22 @@
+# secrets
+.env
+.env.*
+*.pem
+*.key
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# run outputs and caches: keep large artifacts out of git
+runs/
+outputs/
+*.log
+.cache/
+
+# OS and editors
+.DS_Store
+.idea/
+.vscode/
