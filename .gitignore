@@ -4,6 +4,9 @@
 *.pem
 *.key
 
+# machine-specific notes
+LOCAL.md
+
 # python
 __pycache__/
 *.pyc

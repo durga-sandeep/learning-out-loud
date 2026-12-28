@@ -6,8 +6,11 @@ I'm not an expert in most of what's here. Expect wrong turns, corrections, and r
 
 ## How this repo is organised
 
+- [`STATUS.md`](STATUS.md) says where things stand right now and what's next.
 - [`log/`](log/) has one short note per day: what I did, what I learned, what confused me.
+- [`posts/`](posts/) has the post I shared each day, written from that day's log.
 - [`topics/`](topics/) has one folder per topic, with the code, notes and results. A topic can run for many days.
+- [`AGENTS.md`](AGENTS.md) has the rules I and the AI assistants I work with follow here.
 
 ## Topics
 
