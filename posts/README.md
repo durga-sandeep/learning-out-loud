@@ -1,3 +1,3 @@
 # Posts
 
-`day-NNN.md` holds the post shared that day and, once published, a link to it. Every day has one.
+Each file holds one draft and its replies. Choose any draft to share each day. Keep the file number internal and leave dates and day counts out of the post. Once published, save the final text and X link here.

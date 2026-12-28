@@ -29,7 +29,7 @@ The commitment is to share something every day. An experiment moves at the pace 
 ## Who does what
 
 - **Technical work** writes facts to `log/day-NNN.md` and code or results to `topics/`.
-- **Post writing** writes `posts/day-NNN.md`. If the post has a log entry, it states only what the log supports.
+- **Post writing** writes `posts/day-NNN.md`. Use the number only as an internal file ID. Keep drafts flexible and leave dates and day counts out of posts. If the post has a log entry, it states only what the log supports.
 - Whoever ends a session updates `STATUS.md`.
 
 A simple observation needs a post only. A log entry is needed when the post relies on technical work or data.
