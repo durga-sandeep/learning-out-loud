@@ -4,10 +4,11 @@ Last updated: 2026-12-28
 
 ## Now
 
-Both days are drafted. Sandeep will post them on X himself.
+Days 1 through 3 are drafted. Sandeep will post them on X himself.
 
 - **December 29 · [Day 1](posts/day-001.md)** — Standalone post about unread AI responses, then a reply with the [eye-tracking study](log/day-001.md). Whether shorter answers save compute after follow-ups is still an open question.
 - **December 30 · [Day 2](posts/day-002.md)** — Quote [Ezjie's Demon Slayer fan film](https://x.com/Ezjie2/status/2136947595197214846), then reply to that quote post with [Steven Strogatz's thread](https://x.com/stevenstrogatz/status/2098872735266979898) about AI and mathematics.
+- **December 31 · [Day 3](posts/day-003.md)** — AI interface singularity. The main post and ten replies are drafted. Sandeep will supply the video for reply 2. Reply 4 tags @elonmusk. [Research notes](log/day-003.md) cover the sources and the proposed experiment.
 
 ## Done
 
@@ -18,7 +19,8 @@ Both days are drafted. Sandeep will post them on X himself.
 
 ## Next
 
-- As Sandeep shares his X links, save the final text and links in each day's file and mark that day published here. The links in the Day 2 draft are sources.
+- As Sandeep shares his X links, save the final text and links in each day's file and mark that day published here. The links in the Day 2 and Day 3 drafts are sources.
+- Day 3, reply 10 proposes comparing two mock delivery apps. No experiment has run yet. Add results only after testing.
 - Topic 01, question 1: read one benchmark task and understand how its score is produced.
 
 ## Open questions
